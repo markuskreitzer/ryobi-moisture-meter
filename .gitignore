@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.generated/
+calibration.csv
+
+# Reverse-engineering scratch files. These are useful locally but should not be
+# redistributed in the public repo.
+app_dump/
+decompiled/
+vendor/
+
+# Keep selected sample captures explicit; ignore ad-hoc future recordings.
+captures/*.wav
+!captures/air_app_x1100.wav
+!captures/wood_confirmed_app_x1100.wav
+!captures/damp_cloth_app_tone.wav
+!captures/damp_cloth_generated_tone.wav
+!captures/bridged_app_x1100.wav
